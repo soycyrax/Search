@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Google Search</title>
+    <link rel="stylesheet" href="styles.css">
+
+<style>
+/* --- Google-like search bar override --- */
+input[type="search"], input[type="text"], input[name="q"], .search-bar, #search, .gsc-input, input.search {
+  font-family: Arial, Helvetica, sans-serif !important;
+  font-size: 16px !important;
+  height: 44px !important;
+  line-height: 20px !important;
+  padding: 0 16px !important;
+  border-radius: 24px !important;
+  border: 1px solid #dfe1e5 !important;
+  box-shadow: 0 1px 6px rgba(32,33,36,0.28) !important;
+  outline: none !important;
+  -webkit-appearance: none !important;
+  width: 100% !important;
+  max-width: 584px !important;
+  background-color: #fff !important;
+  box-sizing: border-box !important;
+}
+
+/* Keep the search input visually centered on search pages if the page centers content */
+.search-bar-wrapper, .search-form, .search-container {
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  width: 100% !important;
+  margin: 24px auto !important;
+}
+
+/* Ensure buttons near the input don't break layout */
+input[type="submit"], button {
+  height: 36px !important;
+  border-radius: 18px !important;
+  padding: 0 12px !important;
+  margin-left: 8px !important;
+}
+
+/* --- Advanced page left alignment override --- */
+.advanced-page, .advanced, .advanced-search, #advanced, .advanced-container, .advanced-content {
+  text-align: left !important;
+  margin-left: 0 !important;
+  margin-right: auto !important;
+}
+
+/* Generic override to left-align main container on pages that contain 'advanced' word */
+body[class*="advanced"], body[id*="advanced"] {
+  text-align: left !important;
+}
+</style>
+</head>
+<body>
+    <div class="nav">
+        <a href="image.html">Image Search</a>
+        <a href="advanced.html">Advanced Search</a>
+    </div>
+    <div class="main">
+        <img src="https://www.google.com/images/branding/googlelogo/2x/googlelogo_color_272x92dp.png" 
+             alt="Google logo" class="logo">
+        <form action="https://www.google.com/search" method="get">   
+                <input type="text" name="q" class="search-bar">
+            <div class="buttons">
+                <input type="submit" value="Google Search">
+                <input type="submit" name="btnI" value="I'm Feeling Lucky">
+            </div>
+        </form>
+    </div>
+</body>
+</html>
